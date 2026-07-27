@@ -1,0 +1,6 @@
+{
+  "name": "Portfolio Admin Dashboard",
+  "description": "An administrative dashboard for portfolio, project, and certificate management with full dev-ready RESTful APIs, dark mode support, and secure Supabase backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

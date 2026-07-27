@@ -1,0 +1,22 @@
+[
+  {
+    "id": "cert-1",
+    "title": "Google Cloud Certified: Associate Cloud Engineer",
+    "issuer": "Google Cloud",
+    "issue_date": "2026-05-18",
+    "credential_url": "https://credentials.google.com/check/ace-12345",
+    "image_url": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1200&auto=format&fit=crop",
+    "description": "Demonstrates competency in deploying applications, monitoring operations, and managing enterprise cloud identity and database access on Google Cloud Platform.",
+    "created_at": "2026-05-18T10:00:00Z"
+  },
+  {
+    "id": "cert-2",
+    "title": "Full-Stack Web Development Mastery",
+    "issuer": "SuperDev Academy",
+    "issue_date": "2025-11-05",
+    "credential_url": "https://credentials.superdev.org/fullstack-mastery",
+    "image_url": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop",
+    "description": "A comprehensive 600-hour program focusing on modern software engineering practices, React, Node.js development, database structures, security audits, and system design.",
+    "created_at": "2025-11-05T10:00:00Z"
+  }
+]

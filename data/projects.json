@@ -1,0 +1,35 @@
+[
+  {
+    "id": "proj-1",
+    "title": "Jufron AI Portfolio Platform",
+    "description": "An interactive, elegant showcase of engineering work, complete with real-time analytics, server-side content generation, and full integration with Supabase for fast data updates.",
+    "repo_url": "https://github.com/jufron/portfolio-platform",
+    "demo_url": "https://jufron.dev",
+    "thumbnail_url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop",
+    "technologies": ["React", "Express", "Vite", "Supabase", "Tailwind CSS", "TypeScript"],
+    "created_at": "2026-06-15T12:00:00Z",
+    "featured": true
+  },
+  {
+    "id": "proj-2",
+    "title": "Smart Logistics & Routing Engine",
+    "description": "A high-performance route optimization engine built to minimize empty container runs. Features heat-mapping visualizations, live vehicle tracking, and automated fuel efficiency calculations.",
+    "repo_url": "https://github.com/jufron/logistics-routing",
+    "demo_url": "https://routing-demo.jufron.dev",
+    "thumbnail_url": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=1200&auto=format&fit=crop",
+    "technologies": ["React", "D3.js", "Node.js", "Google Maps API", "PostgreSQL"],
+    "created_at": "2026-05-10T12:00:00Z",
+    "featured": true
+  },
+  {
+    "id": "proj-3",
+    "title": "E-Commerce Dashboard & Analytics",
+    "description": "A real-time financial tracking dashboard featuring interactive line, area, and bar charts. Incorporates webhooks for automated order syncing and user permission roles.",
+    "repo_url": "https://github.com/jufron/ecommerce-dashboard",
+    "demo_url": "https://shop-analytics.jufron.dev",
+    "thumbnail_url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop",
+    "technologies": ["React", "Recharts", "Tailwind CSS", "Express", "Supabase"],
+    "created_at": "2026-04-22T12:00:00Z",
+    "featured": false
+  }
+]

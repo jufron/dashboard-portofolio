@@ -1,0 +1,15 @@
+{
+  "name": "Jufron",
+  "bio": "Full Stack Web Developer & Software Engineer passionate about crafting beautiful, high-performance web applications and cloud architectures.",
+  "email": "jufrontamoama@gmail.com",
+  "phone": "+62 812-3456-7890",
+  "location": "Jakarta, Indonesia",
+  "avatar_url": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=400&auto=format&fit=crop",
+  "socials": {
+    "github": "https://github.com/jufron",
+    "linkedin": "https://linkedin.com/in/jufron",
+    "twitter": "https://twitter.com/jufron",
+    "instagram": "https://instagram.com/jufron",
+    "youtube": ""
+  }
+}
